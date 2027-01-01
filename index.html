@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="和鸣 Hémíng — a layered Chinese soundscape experience." />
+    <title>和鸣 Hémíng — Soundscapes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="overrides.css?v=20260930-1" />
+    <link rel="stylesheet" href="playful.css" />
+    <link rel="stylesheet" href="screens.css" />
+    <link rel="stylesheet" href="carousel-focus.css" />
+    <link rel="stylesheet" href="language.css" />
+    <link rel="stylesheet" href="night.css" />
+    <link rel="stylesheet" href="image-background.css" />
+    <link rel="stylesheet" href="preset-backgrounds.css" />
+    <link rel="stylesheet" href="simple-palette.css" />
+    <link rel="stylesheet" href="card-images.css" />
+    <link rel="stylesheet" href="typography-cleanup.css" />
+  </head>
+  <body>
+    <div class="ambient-glow" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#soundscapes" data-screen="soundscapes"><span class="brand-cn">和鸣</span><span class="brand-en">HÉMÍNG</span></a>
+      <div class="header-actions"><button class="language-toggle" id="language-toggle" type="button">EN</button><button class="about-button" type="button" data-screen="about">关于</button><button class="quiet-button" type="button" data-create="true">创建 <span>↗</span></button></div>
+    </header>
+
+    <main id="top">
+      <section class="intro wrap">
+        <div class="intro-copy"><p class="eyebrow">选择一个声音世界 / 中国声音景观</p><h1>选择你的<br /><em>聆听体验。</em></h1><button class="hero-about" type="button" data-screen="about">关于和鸣 <span>↗</span></button><p class="intro-text">选择一个场景，叠加属于你的声音，创造一个想听的世界。</p></div>
+        <div class="intro-mark" aria-label="Hémíng soundscape mark"><span>和</span><span>鸣</span><small>sounds in response</small></div>
+      </section>
+
+      <section class="soundscapes wrap" id="soundscapes">
+        <div class="section-top"><div><p class="eyebrow">01 / 选择声音场景</p><h2>选择一个<em>声音场景。</em></h2></div><p class="section-note">滑动浏览场景，选择一个开始聆听，或创建你的专属混音。</p></div>
+        <div class="carousel-shell"><button class="carousel-arrow prev" type="button" aria-label="Previous soundscape">←</button><div class="carousel-viewport"><div class="carousel-track" id="carousel-track"></div></div><button class="carousel-arrow next" type="button" aria-label="Next soundscape">→</button></div>
+        <div class="carousel-status"><span id="carousel-count">01 / 05</span><div class="progress-line"><span id="carousel-progress"></span></div><span>drag / scroll</span></div>
+      </section>
+
+      <section class="mixer wrap" id="build">
+        <div class="section-top"><div><p class="eyebrow">02 / 打造你的混音</p><div class="mixer-title-row"><h2 id="mixer-title">打造你的<em>专属混音。</em></h2><button class="page-about" type="button" data-screen="about">了解更多 <span>↗</span></button></div></div><div class="active-scene"><button class="back-button" type="button" data-screen="soundscapes">← 返回场景</button><span class="scene-dot"></span><span id="scene-label">自定义声音场景</span></div></div>
+        <div class="mixer-grid">
+          <div class="layers-panel"><div class="panel-heading"><h3>声音图层</h3><button class="add-layer" id="add-layer" type="button">+ 添加声音</button></div><div class="layer-list" id="layer-list"></div><button class="add-layer mobile-add" id="add-layer-mobile" type="button">+ 添加更多声音</button></div>
+          <aside class="settings-panel"><div class="setting-block"><label for="duration">时长</label><div class="select-wrap"><select id="duration"><option value="15">15 分钟</option><option value="30" selected>30 分钟</option><option value="60">60 分钟</option><option value="120">2 小时</option></select><span>⌄</span></div></div><div class="setting-block spatial-setting"><div><label for="spatial-toggle">空间音频</label><p>让声音在声场中缓慢移动。</p></div><label class="switch"><input id="spatial-toggle" type="checkbox" /><span></span></label></div><div class="settings-divider"></div><div class="setting-summary"><span>当前混音</span><strong id="layer-count">0 个声音</strong></div><button class="play-button" id="play-button" type="button"><span class="play-icon">▶</span><span id="play-label">试听混音</span></button><button class="download-button" id="download-button" type="button">下载 MP3 <span>↓</span></button><p class="download-note" id="download-note">添加音频文件后即可导出 MP3。</p></aside>
+        </div>
+      </section>
+
+      <section class="about wrap" id="about"><div><p class="eyebrow">03 / 关于和鸣</p><h2>许多声音。<br /><em>一个氛围。</em></h2></div><div class="about-copy"><p>和鸣代表声音彼此呼应、共同构成和谐的听觉体验。和鸣将历史悠久的声音景观传统与当代中国的日常环境带到同一个聆听空间。</p><p>选择一个精心制作的场景，或创造完全属于你的声音世界。</p></div></section>
+    </main>
+
+    <footer class="site-footer wrap"><span>和鸣 HÉMÍNG</span><span>声音伴你，无论身在何处。</span><span>2026</span></footer>
+    <script src="script.js?v=20260929-6"></script>
+    <script>(()=>{const bind=()=>{const b=document.getElementById('play-button');if(b)b.onclick=()=>togglePlayback()};bind();document.addEventListener('DOMContentLoaded',bind)})();</script>
+    <script src="preview-fix.js?v=20260929-2"></script>
+    <script src="save-fix.js?v=20260929-3"></script>
+    <script src="download-fix.js?v=20260930-3"></script>
+    <script src="duration-fix.js?v=20260930-2"></script>
+    <script src="page-behavior-fix.js?v=20260930-1"></script>
+  </body>
+</html>

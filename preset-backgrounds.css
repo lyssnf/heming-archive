@@ -1,0 +1,5 @@
+body[data-scene="tea-house"]{background-image:linear-gradient(rgba(18,31,48,.22),rgba(18,31,48,.34)),url("assets/cards/tea-house-moonless.png")}
+body[data-scene="metro-ride"]{background-image:linear-gradient(rgba(18,31,48,.18),rgba(18,31,48,.34)),url("assets/cards/metro-ride-moonless.png")}
+body[data-scene="pine-wind"]{background-image:linear-gradient(rgba(18,31,48,.18),rgba(18,31,48,.34)),url("assets/cards/pine-wind-garden-moonless.png")}
+body[data-scene="rain-garden"]{background-image:linear-gradient(rgba(18,31,48,.18),rgba(18,31,48,.34)),url("assets/cards/listening-to-rain-garden-moonless-v2.png")}
+body[data-scene="custom"]{background-image:linear-gradient(rgba(18,31,48,.18),rgba(18,31,48,.34)),url("assets/cards/build-your-own-moonless-v2.png")}
